@@ -5,14 +5,43 @@
 <description><![CDATA[What Joar is Having]]></description>
 <link>https://joarvarndt.se/food/</link>
 <atom:link href="https://joarvarndt.se/food/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 27 Nov 2026 04:35:14 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 06:12:09 +0800</lastBuildDate>
+<item>
+  <title><![CDATA[27 November 2026]]></title>
+  <description><![CDATA[
+<nav id="table-of-contents" aria-label="Entry navigation">
+<h2 class="text-table-of-contents"><a class="is-older" href="./2026-11-26.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
+<a class="food-entry-up" href="./index.html">Calendar</a>
+<span class="is-newer is-disabled" aria-hidden="true"></span>
+</h2></nav>
+</div>
+
+<figure>
+<img src="./static/display/2026-11-27-1600x.webp" alt="Chicken broth ramen." loading="eager" decoding="async">
+
+</figure>
+
+<p>
+Chicken broth ramen. Maybe I am feeling a bit nostalgic for all the
+food I&rsquo;ve been eating here, for this is another <a href="https://joarvarndt.se/food/2026-09-27.html">repeat</a> of a
+restaurant, although with a slightly different order. Not quite as
+good as the last time&rsquo;s <i>black pepper</i> broth, although still very good.
+I really like the choice of glasses as well — comparatively shallow,
+with a hexagonal base and round top. It feels very nice in the hand.
+</p>
+
+]]></description>
+  <link>https://joarvarndt.se/food/2026-11-27.html</link>
+  <guid>https://joarvarndt.se/food/2026-11-27.html</guid>
+  <pubDate>Fri, 27 Nov 2026 12:00:00 +0800</pubDate>
+</item>
 <item>
   <title><![CDATA[26 November 2026]]></title>
   <description><![CDATA[
 <nav id="table-of-contents" aria-label="Entry navigation">
 <h2 class="text-table-of-contents"><a class="is-older" href="./2026-11-25.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
 <a class="food-entry-up" href="./index.html">Calendar</a>
-<span class="is-newer is-disabled" aria-hidden="true"></span>
+<a class="is-newer" href="./2026-11-27.html"><span aria-hidden="true">→</span><span class="sr-only">Next day</span></a>
 </h2></nav>
 </div>
 
@@ -1787,7 +1816,7 @@ the ones close to my apartment.
 It is too soon to say.
 </p>
 
-<div class="flushright" id="orge88cd2c">
+<div class="flushright" id="orgb86c7f4">
 <p>
 — Zhou Enlai (周恩来) on the consequences of the French revolution.
 </p>
