@@ -5,14 +5,43 @@
 <description><![CDATA[What Joar is Having]]></description>
 <link>https://joarvarndt.se/food/</link>
 <atom:link href="https://joarvarndt.se/food/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 04 Dec 2026 03:02:37 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 03:11:18 +0800</lastBuildDate>
+<item>
+  <title><![CDATA[2 December 2026]]></title>
+  <description><![CDATA[
+<nav id="table-of-contents" aria-label="Entry navigation">
+<h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-01.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
+<a class="food-entry-up" href="./index.html">Calendar</a>
+<span class="is-newer is-disabled" aria-hidden="true"></span>
+</h2></nav>
+</div>
+
+<figure>
+<img src="./static/display/2026-12-02-1600x.webp" alt="Steamed pork bun." loading="eager" decoding="async">
+
+</figure>
+
+<p>
+Had some trouble sleeping and so went and bought a steamed pork bun
+that I ate with a view of Kinmen bridge. The bridge is quite
+impressive at 5km connecting Greater Kinmen Island (Quemoy) with the
+island of Lièyǔ, with a population of 13000 people. Amusingly enough
+Kinmen literally means &ldquo;golden gate&rdquo; (金門) and so its name is the
+same as another very <a href="https://en.wikipedia.org/wiki/Golden_Gate_Bridge">famous bridge</a>.
+</p>
+
+]]></description>
+  <link>https://joarvarndt.se/food/2026-12-02.html</link>
+  <guid>https://joarvarndt.se/food/2026-12-02.html</guid>
+  <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
+</item>
 <item>
   <title><![CDATA[1 December 2026]]></title>
   <description><![CDATA[
 <nav id="table-of-contents" aria-label="Entry navigation">
 <h2 class="text-table-of-contents"><a class="is-older" href="./2026-11-30.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
 <a class="food-entry-up" href="./index.html">Calendar</a>
-<span class="is-newer is-disabled" aria-hidden="true"></span>
+<a class="is-newer" href="./2026-12-02.html"><span aria-hidden="true">→</span><span class="sr-only">Next day</span></a>
 </h2></nav>
 </div>
 
@@ -1921,7 +1950,7 @@ the ones close to my apartment.
 It is too soon to say.
 </p>
 
-<div class="flushright" id="org3688e3e">
+<div class="flushright" id="orgb8f06d3">
 <p>
 — Zhou Enlai (周恩来) on the consequences of the French revolution.
 </p>
