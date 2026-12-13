@@ -1,0 +1,7 @@
+#+date: <2026-12-12>
+#+description: Some form of red radish sandwhich or pancake.
+
+[[file:~/Documents/blog/food/images/2026-12-12.jpg]]
+
+Some form of red radish sandwhich or pancake.
+
