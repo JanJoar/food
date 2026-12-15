@@ -5,14 +5,52 @@
 <description><![CDATA[What Joar is Having]]></description>
 <link>https://joarvarndt.se/food/</link>
 <atom:link href="https://joarvarndt.se/food/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 15 Dec 2026 08:33:36 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:44:29 +0800</lastBuildDate>
+<item>
+  <title><![CDATA[14 December 2026]]></title>
+  <description><![CDATA[
+<nav id="table-of-contents" aria-label="Entry navigation">
+<h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-13.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
+<a class="food-entry-up" href="./index.html">Calendar</a>
+<span class="is-newer is-disabled" aria-hidden="true"></span>
+</h2></nav>
+</div>
+
+<figure>
+<img src="./static/display/2026-12-14-1600x.webp" alt="Fried duck with rice." loading="eager" decoding="async">
+
+</figure>
+
+<p>
+Fried duck with rice, cabbage, stewed vegetables, and a classic
+Chinese cucumber salad with side of soup. The combination as a whole
+was great, but I particularly enjoyed the small green paste seen at
+the top of the image, as well as generally getting a lot of greens
+that are otherwise quite difficult to get when eating out here.
+</p>
+
+<p>
+This past week has seen a lot of brown, tan, and khaki-coloured food
+on the blog, partly from eating a lot of dough-based food and also
+forgetting to take pictures of the more colourful things I have been
+eating, so it is nice to get this splash of green and red on the
+timeline. It is interesting to think about how my eating habits are
+changed by being aware of finding things to upload here. Food for
+thought.
+</p>
+
+]]></description>
+  <link>https://joarvarndt.se/food/2026-12-14.html</link>
+  <guid>https://joarvarndt.se/food/2026-12-14.html</guid>
+  <pubDate>Mon, 14 Dec 2026 12:00:00 +0800</pubDate>
+</item>
 <item>
   <title><![CDATA[13 December 2026]]></title>
   <description><![CDATA[
 <nav id="table-of-contents" aria-label="Entry navigation">
 <h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-12.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
 <a class="food-entry-up" href="./index.html">Calendar</a>
-<span class="is-newer is-disabled" aria-hidden="true"></span>
+<a class="is-newer" href="./2026-12-14.html"><span aria-hidden="true">→</span><span class="sr-only">Next day</span></a>
 </h2></nav>
 </div>
 
@@ -2228,7 +2266,7 @@ the ones close to my apartment.
 It is too soon to say.
 </p>
 
-<div class="flushright" id="org86989f1">
+<div class="flushright" id="org2e4615a">
 <p>
 — Zhou Enlai (周恩来) on the consequences of the French revolution.
 </p>
