@@ -5,14 +5,41 @@
 <description><![CDATA[What Joar is Having]]></description>
 <link>https://joarvarndt.se/food/</link>
 <atom:link href="https://joarvarndt.se/food/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 13 Dec 2026 12:50:48 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:33:36 +0800</lastBuildDate>
+<item>
+  <title><![CDATA[13 December 2026]]></title>
+  <description><![CDATA[
+<nav id="table-of-contents" aria-label="Entry navigation">
+<h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-12.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
+<a class="food-entry-up" href="./index.html">Calendar</a>
+<span class="is-newer is-disabled" aria-hidden="true"></span>
+</h2></nav>
+</div>
+
+<figure>
+<img src="./static/display/2026-12-13-1600x.webp" alt="Michelin pepper buns" loading="eager" decoding="async">
+
+</figure>
+
+<p>
+Finally tried the Michelin pepper buns at Rahoe. Similarly to the
+braised pork rice <a href="https://joarvarndt.se/food/2026-12-07">earlier</a> in the week it is good, but not considerably
+better than what I&rsquo;ve had before. I might even say that it was not as
+good as what I had at a <a href="https://joarvarndt.se/food/2026-11-24">random shop</a> in Daan.
+</p>
+
+]]></description>
+  <link>https://joarvarndt.se/food/2026-12-13.html</link>
+  <guid>https://joarvarndt.se/food/2026-12-13.html</guid>
+  <pubDate>Sun, 13 Dec 2026 12:00:00 +0800</pubDate>
+</item>
 <item>
   <title><![CDATA[12 December 2026]]></title>
   <description><![CDATA[
 <nav id="table-of-contents" aria-label="Entry navigation">
 <h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-11.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
 <a class="food-entry-up" href="./index.html">Calendar</a>
-<span class="is-newer is-disabled" aria-hidden="true"></span>
+<a class="is-newer" href="./2026-12-13.html"><span aria-hidden="true">→</span><span class="sr-only">Next day</span></a>
 </h2></nav>
 </div>
 
@@ -2201,7 +2228,7 @@ the ones close to my apartment.
 It is too soon to say.
 </p>
 
-<div class="flushright" id="org6f229db">
+<div class="flushright" id="org86989f1">
 <p>
 — Zhou Enlai (周恩来) on the consequences of the French revolution.
 </p>
