@@ -1,0 +1,7 @@
+#+date: <2026-12-16>
+#+description: Fried chicken.
+
+[[file:~/Documents/blog/food/images/2026-12-16.jpg]]
+
+Some simple fried chicken out in the rain.
+
