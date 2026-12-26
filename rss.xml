@@ -5,14 +5,43 @@
 <description><![CDATA[What Joar is Having]]></description>
 <link>https://joarvarndt.se/food/</link>
 <atom:link href="https://joarvarndt.se/food/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 26 Dec 2026 09:57:36 +0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:03:56 +0800</lastBuildDate>
+<item>
+  <title><![CDATA[25 December 2026]]></title>
+  <description><![CDATA[
+<nav id="table-of-contents" aria-label="Entry navigation">
+<h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-24.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
+<a class="food-entry-up" href="./index.html">Calendar</a>
+<span class="is-newer is-disabled" aria-hidden="true"></span>
+</h2></nav>
+</div>
+
+<figure>
+<img src="./static/display/2026-12-25-1600x.webp" alt="Mulled wine and lebkuchen" loading="eager" decoding="async">
+
+</figure>
+
+<p>
+Went to <span class="small-caps">ikea</span> in the hopes of getting some traditional Christmas food
+for Christmas day, but unfortunately the selection was very sparse
+(they don&rsquo;t celebrate Christmas here after all!). Fortunately they did
+have some classic alcoholic and <a href="https://joarvarndt.se/passion">non-alcoholic</a> <i><a href="https://en.wikipedia.org/wiki/Gl%C3%B6gg">glögg</a></i> — a Swedish
+variety of mulled wine — that I could pair with some German <i><a href="https://en.wikipedia.org/wiki/Lebkuchen">lebkuchen</a></i>
+that my mother sent me from Berlin.
+</p>
+
+]]></description>
+  <link>https://joarvarndt.se/food/2026-12-25.html</link>
+  <guid>https://joarvarndt.se/food/2026-12-25.html</guid>
+  <pubDate>Fri, 25 Dec 2026 12:00:00 +0800</pubDate>
+</item>
 <item>
   <title><![CDATA[24 December 2026]]></title>
   <description><![CDATA[
 <nav id="table-of-contents" aria-label="Entry navigation">
 <h2 class="text-table-of-contents"><a class="is-older" href="./2026-12-23.html"><span aria-hidden="true">←</span><span class="sr-only">Previous day</span></a>
 <a class="food-entry-up" href="./index.html">Calendar</a>
-<span class="is-newer is-disabled" aria-hidden="true"></span>
+<a class="is-newer" href="./2026-12-25.html"><span aria-hidden="true">→</span><span class="sr-only">Next day</span></a>
 </h2></nav>
 </div>
 
@@ -2527,7 +2556,7 @@ the ones close to my apartment.
 It is too soon to say.
 </p>
 
-<div class="flushright" id="orga02fad2">
+<div class="flushright" id="org9af3ea7">
 <p>
 — Zhou Enlai (周恩来) on the consequences of the French revolution.
 </p>
