@@ -1,7 +1,7 @@
-#+date: <2027-12-31>
+#+date: <2026-12-31>
 #+description: New year's dinner
 
-[[file:~/Documents/blog/food/images/2027-12-31.jpg]]
+[[file:~/Documents/blog/food/images/2026-12-31.jpg]]
 
 Happy new year! Celebrating the turning to the 116th year of the
 [[https://en.wikipedia.org/wiki/Republic_of_China_calendar][Minguo calendar]] with a lovely vegetarian dinner.
